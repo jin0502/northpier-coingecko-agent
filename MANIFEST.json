@@ -1,0 +1,147 @@
+{
+  "project": "northpier",
+  "version": "0.1.1",
+  "job": "coingecko-ai-agents-roman-fix2-20261210",
+  "track": "ai_agents",
+  "concept": "grounded_traceable_solana_token_risk_agent_cli_mcp",
+  "generated_at": "2026-12-10T13:14:29Z",
+  "base_job": "coingecko-ai-agents-roman-fix-20261209",
+  "base_archive_sha256": "38417ca8b289328106614b55118b8c83e67e259c3b39d51f59ecfb1665e0ed47",
+  "files": [
+    {
+      "path": ".env.example",
+      "sha256": "9e6c3c1643724d7a6ab6155a485a11c107048a9d180a395b917490bf7957ada4",
+      "bytes": 537
+    },
+    {
+      "path": "DEMO.md",
+      "sha256": "387266aaf1c96524c5683058596e492a476c7b64411f1ca1ea9e251086f47990",
+      "bytes": 2188
+    },
+    {
+      "path": "README.md",
+      "sha256": "09f2064b6b5bfdf8c1dd5402a0ea565ae419c0d89e89c45de76af59716ef9973",
+      "bytes": 5469
+    },
+    {
+      "path": "northpier/__init__.py",
+      "sha256": "67f6278ba4511c879036095e31a6411fe850ac6ea07ccda47ce42c722a4b93be",
+      "bytes": 98
+    },
+    {
+      "path": "northpier/__main__.py",
+      "sha256": "342dfc7e6f144e1611d98e61dd3ea018bd92e9666a44ea73f31879911470b657",
+      "bytes": 139
+    },
+    {
+      "path": "northpier/cli.py",
+      "sha256": "1eaabc610d3022f37e4fb094308cd2fe5e564f5f3b24c08ece3168c4339c2c89",
+      "bytes": 3029
+    },
+    {
+      "path": "northpier/coingecko.py",
+      "sha256": "dc287aefb7d232c7bd9584893c3d3e14fd36b2d986c0d3831394453cfa2dd789",
+      "bytes": 5620
+    },
+    {
+      "path": "northpier/diligence.py",
+      "sha256": "cb8ea95e50fdbf573a5ee61dc5f373124f845272c9c18a5ca470307ec4cfbfc8",
+      "bytes": 21656
+    },
+    {
+      "path": "northpier/fixtures/bonk_chart.json",
+      "sha256": "931ec9c3225ffb9553faae143beb58dda6256d383e06c2f811193019af305282",
+      "bytes": 5641
+    },
+    {
+      "path": "northpier/fixtures/bonk_coin.json",
+      "sha256": "afb42dbc85313b4781e8966c0edc11dc9b5e9c3c122769657dd6fce42580993d",
+      "bytes": 47948
+    },
+    {
+      "path": "northpier/fixtures/bonk_holders.json",
+      "sha256": "453f020ab9c678d6669cc0d9a8af2e47ca08149ed982a814358b14c8750843eb",
+      "bytes": 674
+    },
+    {
+      "path": "northpier/fixtures/bonk_pools.json",
+      "sha256": "bc70e720b77b825098aa5da67a9c49a7a6f0b2410d54c1dbaed19eff65d8e572",
+      "bytes": 770
+    },
+    {
+      "path": "northpier/fixtures/bonk_solana.json",
+      "sha256": "ce26d2a16e7383c7570e38fb23cb35bc9f8340783cfa6af942f241992f08c292",
+      "bytes": 378
+    },
+    {
+      "path": "northpier/mcp_server.py",
+      "sha256": "ecb26ceed40375968363aea916b15b5cfa9701b9a77bf0120b0342d668aaf594",
+      "bytes": 5070
+    },
+    {
+      "path": "northpier/solana_rpc.py",
+      "sha256": "bf007f59b8054f8f94127486f06ca7901a4bd965162548aa138e43728168d840",
+      "bytes": 4365
+    },
+    {
+      "path": "run_output/cli-diligence-live.err",
+      "sha256": "bff1f18235003ae5d61383204bed261405115ddf4bc4a169d4f2c21c2424b099",
+      "bytes": 45
+    },
+    {
+      "path": "run_output/cli-diligence-live.txt",
+      "sha256": "9636eb5f76c1349f6baaeda29e45f1fd207320d221829eb3b3d423fa2a444e30",
+      "bytes": 4184
+    },
+    {
+      "path": "run_output/cli-diligence-mock.err",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "run_output/cli-diligence-mock.txt",
+      "sha256": "e430555117de5abae5fe9c73c8c0c4ada68dc425c1bf422036ff72db9ae13885",
+      "bytes": 3758
+    },
+    {
+      "path": "run_output/mcp-session.err",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "run_output/mcp-session.txt",
+      "sha256": "f3bcdd0d949a328d5e28e3e5dc3af71e6a32f352a430687effbe10c0e06abb98",
+      "bytes": 2050
+    },
+    {
+      "path": "run_output/memo-bonk-live.md",
+      "sha256": "0a7ce1b546909e6ce356b3051aaed9e92bcf2d6f38bb3049e5e28a284df3e5d2",
+      "bytes": 4183
+    },
+    {
+      "path": "run_output/memo-bonk-mock.md",
+      "sha256": "4a8bac8ad21291588da910815d42496af4f24230964385dedc09856e022ef135",
+      "bytes": 3757
+    },
+    {
+      "path": "screenshots/01-cli-diligence.png",
+      "sha256": "752169072b1a7719f4c48cdbe14b827966ad0d08b5391c27e5d0f00758d0f929",
+      "bytes": 76063
+    },
+    {
+      "path": "screenshots/02-memo-verdict.png",
+      "sha256": "385338fa63a987f1d797565a67492d4c4a84b377da1ce3ab9b1494dd858c659c",
+      "bytes": 65707
+    },
+    {
+      "path": "screenshots/03-mcp-tools.png",
+      "sha256": "51234f2671ec4ba3979010fb8706f420465c21e4e8cc15ff8b41ec51440060a5",
+      "bytes": 51960
+    },
+    {
+      "path": "tests/test_northpier.py",
+      "sha256": "9a8067e5511299ef450fe55757512f1e6cd0ead3d44bbf4b2bb8cb71b1abd354",
+      "bytes": 12890
+    }
+  ]
+}

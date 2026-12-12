@@ -1,0 +1,16 @@
+{
+  "supply": {
+    "amount": "8799426208801852995",
+    "decimals": 5,
+    "uiAmount": 87994262088018.53,
+    "uiAmountString": "87994262088018.52995"
+  },
+  "mint": {
+    "decimals": 5,
+    "freezeAuthority": null,
+    "isInitialized": true,
+    "mintAuthority": null,
+    "supply": "8799426208801852995"
+  },
+  "mint_address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+}
